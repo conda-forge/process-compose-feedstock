@@ -1,5 +1,5 @@
 context:
-  version: "1.124.0"
+  version: "1.130.0"
 
 package:
   name: process-compose
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/F1bonacc1/process-compose/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 1e2fcdfd141d0f4591db266cbf42f20ccee7621183405cec794f762cec33e3ac
+  sha256: 1a0c1ff538d198a8432c2125d0213e352e816dbd2588d913e19952af4b7aebde
   target_directory: src
 
 build:
